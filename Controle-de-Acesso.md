@@ -1,4 +1,4 @@
-# ** PROCEDIMENTO DE CONTROLE DE ACESSO**
+# PROCEDIMENTO DE CONTROLE DE ACESSO
 
 _Programa de Privacidade e Proteção de Dados_
 
