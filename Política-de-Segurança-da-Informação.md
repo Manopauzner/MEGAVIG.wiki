@@ -94,7 +94,7 @@ Os acessos devem ser concedidos aos profissionais, incluindo prestadores de serv
 
 Os acessos devem ser rastreáveis, a fim de garantir que todas as ações passíveis de auditoria possam identificar individualmente o profissional, para que sejam responsabilizados por suas ações.
  	
-A comunicação durante o processo de solicitação, aprovação e comunicação de concessão e/ou retirada de acesso deve ser realizada de acordo com o procedimento SEG-MVIG-007-Procedimento de controle de acesso lógico.
+A comunicação durante o processo de solicitação, aprovação e comunicação de concessão e/ou retirada de acesso deve ser realizada de acordo com o procedimento [Controle de acesso](https://github.com/Manopauzner/MEGAVIG/wiki/Controle-de-Acesso).
 
 ## MENSAGENS ELETRÔNICAS (E-MAIL)
 Os serviços de correio eletrônico (e-mail) e acesso à internet disponível na MEGAVIG são de propriedade exclusiva da organização sendo o mesmo para uso profissional, devendo o USUÁRIO tomar os devidos cuidados e evitar o envio de e-mails do tipo corrente, brincadeiras, piadas e similares, podendo sofrer sanções previstas na legislação.
